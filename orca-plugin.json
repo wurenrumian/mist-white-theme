@@ -1,0 +1,33 @@
+{
+  "$schema": "https://raw.githubusercontent.com/stablyai/orca/main/docs/schemas/plugins/orca-plugin.v2.schema.json",
+  "manifestVersion": 2,
+  "execution": "data",
+  "id": "mist-white",
+  "name": "Mist White 素白微岚",
+  "version": "1.0.0",
+  "description": "Orca 深色主题「素白微岚」：冷灰纸面、雾蓝强调色，配套的深色终端 ANSI 调色板。由 Texzi Origami Glass 中单独摘出并自行维护。",
+  "author": {
+    "name": "wuren"
+  },
+  "repository": "https://github.com/wurenrumian/mist-white-theme",
+  "license": "MIT",
+  "engines": {
+    "orca": ">=1.4.246"
+  },
+  "contributes": {
+    "themes": [
+      {
+        "id": "mist-white-dark",
+        "title": "素白微岚 · 深色",
+        "path": "themes/mist-white-dark.json"
+      }
+    ],
+    "terminalThemes": [
+      {
+        "id": "mist-white-dark",
+        "title": "素白微岚 · 深色",
+        "path": "terminal/mist-white-dark.json"
+      }
+    ]
+  }
+}
