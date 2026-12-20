@@ -10,7 +10,7 @@
     "name": "wuren"
   },
   "repository": "https://github.com/wurenrumian/mist-white-theme",
-  "license": "MIT",
+  "license": "LicenseRef-MITNC-1.0",
   "engines": {
     "orca": ">=1.4.246"
   },

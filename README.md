@@ -25,4 +25,4 @@ terminal/mist-white-dark.json 终端 ANSI 16 色 + 光标 / 选区
 
 ## 许可
 
-MIT。原始配色版权归 AiurArtanis (Texzi)，见 `LICENSE`。
+MITNC-1.0 (MIT + NO CLAUDE)。原始配色版权归 AiurArtanis (Texzi)，见 `LICENSE`。
