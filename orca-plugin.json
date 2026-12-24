@@ -4,8 +4,8 @@
   "execution": "data",
   "id": "mist-white",
   "name": "Mist White 素白微岚",
-  "version": "1.0.0",
-  "description": "Orca 深色主题「素白微岚」：冷灰纸面、雾蓝强调色，配套的深色终端 ANSI 调色板。由 Texzi Origami Glass 中单独摘出并自行维护。",
+  "version": "1.1.0",
+  "description": "Orca 主题「素白微岚」浅 / 深双色：极简纯白与冷灰纸面、石板灰蓝强调色，配套同名终端 ANSI 调色板。由 Texzi Origami Glass 中单独摘出并自行维护。",
   "author": {
     "name": "wuren"
   },
@@ -17,12 +17,22 @@
   "contributes": {
     "themes": [
       {
+        "id": "mist-white-light",
+        "title": "素白微岚 · 浅色",
+        "path": "themes/mist-white-light.json"
+      },
+      {
         "id": "mist-white-dark",
         "title": "素白微岚 · 深色",
         "path": "themes/mist-white-dark.json"
       }
     ],
     "terminalThemes": [
+      {
+        "id": "mist-white-light",
+        "title": "素白微岚 · 浅色",
+        "path": "terminal/mist-white-light.json"
+      },
       {
         "id": "mist-white-dark",
         "title": "素白微岚 · 深色",
